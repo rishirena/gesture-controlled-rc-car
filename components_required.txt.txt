@@ -1,0 +1,65 @@
+Gesture Controlled RC Car - Components Required
+
+==============================
+HARDWARE COMPONENTS
+==============================
+
+1. ESP32 Dev Board
+2. L298N Motor Driver Module
+3. 2x DC Gear Motors
+4. Robot Car Chassis
+5. Wheels
+6. Castor Wheel
+7. 7.4V Battery Pack / 2x 3.7V Li-ion Cells
+8. Jumper Wires
+9. USB Cable for ESP32
+10. Laptop / PC
+11. Webcam / Laptop Camera
+
+==============================
+SOFTWARE REQUIREMENTS
+==============================
+
+1. Python 3.11
+2. Arduino IDE
+3. VS Code
+
+==============================
+PYTHON LIBRARIES
+==============================
+
+1. OpenCV
+2. MediaPipe
+3. NumPy
+4. Socket
+5. Time
+6. Math
+
+==============================
+COMMUNICATION
+==============================
+
+1. WiFi Hotspot Connection
+2. TCP Socket Communication
+
+==============================
+PROJECT FEATURES
+==============================
+
+1. Hand Gesture Control
+2. Virtual Steering Wheel Control
+3. Real-Time Hand Tracking
+4. WiFi Controlled Robot
+5. AI-Based Computer Vision Robot
+
+==============================
+OPTIONAL UPGRADES
+==============================
+
+1. Ultrasonic Sensor
+2. Servo Motor
+3. FPV Camera
+4. OLED Display
+5. Buzzer
+6. LED Headlights
+7. PWM Speed Control
