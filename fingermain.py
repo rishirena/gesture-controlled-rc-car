@@ -7,7 +7,7 @@ import time
 # ESP32 SETTINGS
 # =========================
 
-ESP32_IP = "192.168.137.101"
+ESP32_IP = "192.168.137.71"
 PORT = 80
 
 # =========================
@@ -151,19 +151,27 @@ while True:
 
             print("Finger Count:", finger_count)
 
-            # Gesture Mapping
+            # =========================
+            # GESTURE MAPPING
+            # =========================
+
+            # 1 Finger = Left
             if finger_count == 1:
-                command = "FORWARD"
-
-            elif finger_count == 2:
-                command = "BACKWARD"
-
-            elif finger_count == 3:
                 command = "LEFT"
 
-            elif finger_count == 4:
+            # 2 Fingers = Forward
+            elif finger_count == 2:
+                command = "FORWARD"
+
+            # 3 Fingers = Right
+            elif finger_count == 3:
                 command = "RIGHT"
 
+            # 4 Fingers = Backward
+            elif finger_count == 4:
+                command = "BACKWARD"
+
+            # 5 Fingers = Stop
             elif finger_count == 5:
                 command = "STOP"
 
@@ -198,7 +206,7 @@ while True:
         frame
     )
 
-    # ESC to exit
+    # ESC exit
     if cv2.waitKey(1) == 27:
         break
 
